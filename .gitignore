@@ -1,0 +1,23 @@
+
+# Local datasets
+data/raw/
+data/processed/
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local settings and secrets
+.env
+.env.*
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
